@@ -7,13 +7,13 @@
 
 ###6.6 years of strong QA experience in Automation, Functional, Performance and Penetration Testing
 
-Exclusive agile test projects  experience using Selenium, Cucumber, TestNG, HP UFT and Ranorex
-Strong knowledge on test process, programming languages such as Java, VB Script, C#,C++,Gherkin
-Proven test automation capabilities in TDD and BDD -Specflow for Integration and unit testing.
-Formulated high quality Master Test Plan, Test Strategy, Automation PoC, Estimates and Test Scripts
-Efficaciously implemented SDLC, ISO & CMMI standards and worked on Agile Model based projects
-Delivered high quality test results and defects using HP QC, Rally and other test management tools
-Experienced Investment Banking, Trading and FX projects using Murex, Intelligent FX and Summit 
+###Exclusive agile test projects  experience using Selenium, Cucumber, TestNG, HP UFT and Ranorex
+###Strong knowledge on test process, programming languages such as Java, VB Script, C#,C++,Gherkin
+###Proven test automation capabilities in TDD and BDD -Specflow for Integration and unit testing.
+###Formulated high quality Master Test Plan, Test Strategy, Automation PoC, Estimates and Test Scripts
+###Efficaciously implemented SDLC, ISO & CMMI standards and worked on Agile Model based projects
+###Delivered high quality test results and defects using HP QC, Rally and other test management tools
+###Experienced Investment Banking, Trading and FX projects using Murex, Intelligent FX and Summit 
 
 
 ## JOB HISTORY 
