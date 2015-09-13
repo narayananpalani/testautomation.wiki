@@ -1,11 +1,11 @@
 # CURRICULUM VITAE OF NARAYANAN PALANI, TEST LEAD
-ISTQB-ISEB TEST MANAGER, PRINCE2, ITIL, HP AIS, IBM CERTIFIED RATIONAL SPECIALIST
-Work Permit				: 'TIER 1 Exceptional Talent' valid until 5th August 2017
-Email                                                        : exceptionaltalent@tech-center.com
+##ISTQB-ISEB TEST MANAGER, PRINCE2, ITIL, HP AIS, IBM CERTIFIED RATIONAL SPECIALIST
+###Work Permit	: 'TIER 1 Exceptional Talent' valid until 5th August 2017
+###Email: exceptionaltalent@tech-center.com
 
 ## EXPERIENCE SUMMARY
 
-6.6 years of strong QA experience in Automation, Functional, Performance and Penetration Testing
+###6.6 years of strong QA experience in Automation, Functional, Performance and Penetration Testing
 
 Exclusive agile test projects  experience using Selenium, Cucumber, TestNG, HP UFT and Ranorex
 Strong knowledge on test process, programming languages such as Java, VB Script, C#,C++,Gherkin
@@ -18,13 +18,13 @@ Experienced Investment Banking, Trading and FX projects using Murex, Intelligent
 
 ## JOB HISTORY 
 
-Thomson Reuters (Financial &Risk Division) June'15-Present	Lead Quality Engineer
-General Electric (Payroll: Birlasoft UK) Feb’15-May'15		System Analyst
-Lloyds Banking Group (Payroll: Polaris CS) Dec’12 – Jan’15 	Team Leader
-Sabbatical Break for Executive MBA Full Time Nov’11 – Nov’12   Student/Intern
-USBANK (Payroll: Wipro Ltd) May’10 – Nov’11 			Student-Computer Applications*
-Kasikorn Bank (Payroll: Wipro Ltd) Dec’08 – Apr’10 		Student-Computer Applications
-Innovation Centre (Payroll: Wipro Ltd) Sep’07 – Nov’08 		Student-Computer Applications
+###Thomson Reuters (Financial &Risk Division) June'15-Present	Lead Quality Engineer
+###General Electric (Payroll: Birlasoft UK) Feb’15-May'15		System Analyst
+###Lloyds Banking Group (Payroll: Polaris CS) Dec’12 – Jan’15 	Team Leader
+###Sabbatical Break for Executive MBA Full Time Nov’11 – Nov’12   Student/Intern
+###USBANK (Payroll: Wipro Ltd) May’10 – Nov’11 			Student-Computer Applications*
+###Kasikorn Bank (Payroll: Wipro Ltd) Dec’08 – Apr’10 		Student-Computer Applications
+###Innovation Centre (Payroll: Wipro Ltd) Sep’07 – Nov’08 		Student-Computer Applications
 * Student-Computer Applications due to four year work integrated program: MS Software Engineering
 
 ## CERTIFICATIONS
