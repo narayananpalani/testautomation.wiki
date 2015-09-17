@@ -1,1 +1,1 @@
-### Vicapri Global Service Ltd
+![vicapri logo](https://media.licdn.com/mpr/mpr/shrink_200_200/p/3/000/1f7/06f/3683130.png)### Vicapri Global Service Ltd
