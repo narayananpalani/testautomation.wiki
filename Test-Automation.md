@@ -1,6 +1,6 @@
 
 
-# Software Automation Testing Secrets Revealed by Narayanan Palani
+# "Software Automation Testing Secrets Revealed" by Narayanan Palani
 
 ![](http://ecx.images-amazon.com/images/I/71JjZnGzZfL.jpg)
 
@@ -77,4 +77,6 @@ https://www.facebook.com/softwareautomationtestingsecretsrevealed/
 -Rajavarman Rajendran, Test Specialist, USBANK;
 “This is one among the best books in the field of Automation testing. This smartly demonstrates a nice blend of automation tools and its efficiency. A must read for testing professionals for enriching their proficiency and mastering the automation world”
  -Satyadip Das, Test manager, Lloyds Banking Group
+
+![](http://ecx.images-amazon.com/images/I/81uElOWBLuL.jpg)
 
