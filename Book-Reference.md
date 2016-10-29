@@ -80,3 +80,12 @@ https://www.facebook.com/softwareautomationtestingsecretsrevealed/
 
 ![](http://ecx.images-amazon.com/images/I/81uElOWBLuL.jpg)
 
+
+# "Selenium Webdriver - Software Automation Testing Secrets Revealed Part 2" by Narayanan Palani
+
+![](http://www.bookscamel.com/image/cache/catalog/Books/book309E/Front-225x360.jpg)
+![](http://www.bookscamel.com/image/cache/catalog/Books/book309E/Back-495x792.jpg)
+Location:
+https://books.google.co.uk/books?id=MSphDQAAQBAJ
+http://www.bookscamel.com/index.php?route=product/product&product_id=340
+
